@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conheça a história, geografia, cultura e curiosidades dos países do Chifre da África.">
+  <meta name="author" content="Angel">
+  <title>Chifre da África — Conheça a região</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <nav class="navbar container" aria-label="Navegação principal">
+      <a class="brand" href="#inicio" aria-label="Página inicial">
+        <span class="brand-mark">Á</span>
+        <span>Chifre da África</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a class="active" href="#inicio">Início</a>
+        <a href="#paises">Países</a>
+        <a href="#sobre">Sobre a região</a>
+        <a href="#quiz">Quiz</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content reveal">
+        <p class="eyebrow">África Oriental</p>
+        <h1>Conheça o<br><em>Chifre da África</em></h1>
+        <p class="hero-text">Uma região de paisagens extraordinárias, antigos reinos, culturas diversas e uma posição estratégica entre o mar Vermelho e o oceano Índico.</p>
+        <a class="button button-primary" href="#paises">Explorar países <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-coordinates" aria-hidden="true"><span>8° N</span><span>42° E</span></div>
+    </section>
+
+    <section class="countries section" id="paises">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow dark">Explore os países</p>
+            <h2>Quatro povos, uma região</h2>
+          </div>
+          <p>Cada país possui história, geografia e tradições próprias — e juntos formam um dos ambientes culturais mais fascinantes da África.</p>
+        </div>
+
+        <div class="country-grid">
+          <article class="country-card reveal">
+            <div class="card-image">
+              <img src="fotos/Igrejas medievais escavadas em rocha em Lalibela.webp" alt="Igrejas medievais escavadas em rocha em Lalibela, Etiópia">
+              <span class="country-number">01</span>
+            </div>
+            <div class="card-body">
+              <p class="country-region">África Oriental</p>
+              <h3>Etiópia</h3>
+              <p>Uma das civilizações mais antigas do mundo, conhecida por montanhas, riqueza cultural e pela importância histórica do reino axumita.</p>
+              <p class="curiosity"><strong>Curiosidade:</strong> a Etiópia é considerada um dos possíveis berços da espécie humana e possui seu próprio calendário.</p>
+              <a class="card-link" href="etiopia.html">Conhecer país <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="country-card reveal">
+            <div class="card-image">
+              <img src="fotos/somalia.jpeg" alt="Vista urbana e paisagem de Mogadíscio, na Somália">
+              <span class="country-number">02</span>
+            </div>
+            <div class="card-body">
+              <p class="country-region">Costa do Índico</p>
+              <h3>Somália</h3>
+              <p>País da ponta oriental africana, formado por uma longa costa e comunidades cuja identidade é marcada pela poesia e pela vida nômade.</p>
+              <p class="curiosity"><strong>Curiosidade:</strong> a Somália tem o litoral continental mais extenso da África no oceano Índico.</p>
+              <a class="card-link" href="somalia.html">Conhecer país <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="country-card reveal">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85" alt="Paisagem natural da Eritreia">
+              <span class="country-number">03</span>
+            </div>
+            <div class="card-body">
+              <p class="country-region">Mar Vermelho</p>
+              <h3>Eritreia</h3>
+              <p>Na costa do mar Vermelho, reúne planaltos, planícies costeiras e uma arquitetura colonial que preserva diferentes influências.</p>
+              <p class="curiosity"><strong>Curiosidade:</strong> Asmara recebeu o título de Cidade Patrimônio Mundial da UNESCO por seu Modernismo do século XX.</p>
+              <a class="card-link" href="eritrea.html">Conhecer país <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="country-card reveal">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=85" alt="Paisagem costeira de Djibuti">
+              <span class="country-number">04</span>
+            </div>
+            <div class="card-body">
+              <p class="country-region">Golfo de Áden</p>
+              <h3>Djibuti</h3>
+              <p>Pequeno país estratégico nas rotas marítimas, onde vulcões, lagoas salgadas e tradições afars e issas compõem a paisagem.</p>
+              <p class="curiosity"><strong>Curiosidade:</strong> o lago Assal está cerca de 155 metros abaixo do nível do mar e é uma das depressões mais baixas da África.</p>
+              <a class="card-link" href="djibuti.html">Conhecer país <span>↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="sobre">
+      <div class="container about-grid">
+        <div class="map-panel reveal">
+          <div class="map-sky"><span class="sun"></span></div>
+          <svg class="region-map" viewBox="0 0 620 430" role="img" aria-label="Mapa ilustrativo da região do Chifre da África">
+            <path class="land" d="M310 28 L348 70 L395 82 L430 120 L450 158 L500 200 L470 250 L490 300 L420 322 L380 375 L326 350 L290 300 L245 278 L216 230 L238 180 L205 132 L250 95 Z"/>
+            <path class="border" d="M278 92 L315 145 L298 205 L320 260 L290 300"/><path class="border" d="M315 145 L380 170 L395 225 L366 282"/><path class="border" d="M238 180 L298 205 L320 260"/><path class="border" d="M395 225 L450 240 L470 250"/>
+            <g class="map-label"><circle cx="292" cy="174" r="5"/><text x="307" y="178">Etiópia</text></g>
+            <g class="map-label"><circle cx="397" cy="282" r="5"/><text x="412" y="286">Somália</text></g>
+            <g class="map-label"><circle cx="340" cy="120" r="5"/><text x="355" y="124">Eritreia</text></g>
+            <g class="map-label"><circle cx="350" cy="212" r="5"/><text x="365" y="216">Djibuti</text></g>
+          </svg>
+          <p class="map-caption">Mapa ilustrativo — não representa fronteiras oficiais em escala.</p>
+        </div>
+        <div class="about-content reveal">
+          <p class="eyebrow dark">Entenda a região</p>
+          <h2>Onde a África encontra o mar</h2>
+          <p>O Chifre da África é uma península do nordeste da África que avança no mar Arábico, próxima ao golfo de Áden e ao mar Vermelho. A região corresponde ao núcleo formado por Etiópia, Somália, Eritreia e Djibuti.</p>
+          <div class="facts-grid">
+            <div><strong>4</strong><span>países do núcleo</span></div>
+            <div><strong>3</strong><span>mares e golfo próximos</span></div>
+            <div><strong>Milênios</strong><span>de história comercial</span></div>
+          </div>
+          <h3>Uma região geográfica e estratégica</h3>
+          <p>Seu relevo varia entre grandes planaltos, vales, planícies costeiras e áreas vulcânicas. Ao lado das rotas entre o mar Vermelho e o oceano Índico, o Chifre da África teve papel central no comércio regional e global.</p>
+          <h3>Diversidade cultural</h3>
+          <p>O local abriga diferentes povos, línguas e tradições religiosas e sociais, influenciados pela África subsaariana, pelo mundo árabe e pelas antigas redes comerciais do mar Vermelho e do Índico.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="quiz-section section" id="quiz">
+      <div class="container quiz-layout">
+        <div class="quiz-intro reveal">
+          <p class="eyebrow">Aventure-se no conhecimento</p>
+          <h2>Teste seus<br>conhecimentos</h2>
+          <p>Responda 12 perguntas sobre os quatro países e a região do Chifre da África.</p>
+          <div class="score-box">
+            <span>Pontuação</span>
+            <strong id="score-value">0</strong>
+            <small>pontos</small>
+          </div>
+        </div>
+        <div class="quiz-card reveal">
+          <div class="quiz-progress-head">
+            <span id="question-counter">Pergunta 1 de 12</span>
+            <span id="progress-percent">8%</span>
+          </div>
+          <div class="progress-track"><div class="progress-bar" id="progress-bar"></div></div>
+          <div id="quiz-content">
+            <h3 id="question-text"></h3>
+            <div id="answers" class="answers" role="group" aria-label="Alternativas"></div>
+            <p id="answer-feedback" class="answer-feedback" aria-live="polite"></p>
+            <button id="next-button" class="button button-primary next-button" type="button" disabled>Próxima pergunta →</button>
+          </div>
+          <div id="quiz-result" class="quiz-result" hidden>
+            <p class="result-kicker">Resultado final</p>
+            <strong id="result-score">0/12</strong>
+            <p id="result-message"></p>
+            <button id="restart-button" class="button button-primary" type="button">Reiniciar quiz</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#inicio"><span class="brand-mark">Á</span><span>Chifre da África</span></a>
+        <p>Um projeto educativo sobre geografia, história e culturas da África Oriental.</p>
+      </div>
+      <div>
+        <h3>Navegação rápida</h3>
+        <a href="#inicio">Início</a>
+        <a href="#paises">Países</a>
+        <a href="#sobre">Sobre a região</a>
+        <a href="#quiz">Quiz</a>
+      </div>
+      <div>
+        <h3>Fontes de pesquisa</h3>
+        <a href="https://www.britannica.com/place/Horn-of-Africa" target="_blank" rel="noopener">Britannica — Chifre da África</a>
+        <a href="https://whc.unesco.org/en/list/222/" target="_blank" rel="noopener">UNESCO — Asmara</a>
+        <a href="https://www.cia.gov/the-world-factbook/" target="_blank" rel="noopener">CIA — World Factbook</a>
+        <p class="image-credit">Fotografias ilustrativas via Unsplash.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Chifre da África</span><span>Desenvolvido para fins educativos</span></div>
+  </footer>
+</body>
+</html>
